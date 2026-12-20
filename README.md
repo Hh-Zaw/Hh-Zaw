@@ -2,7 +2,7 @@
 
 ## 🔐 Cybersecurity Analyst
 
-I'm a Computer Science student at Auckland University of Technology (AUT) studying Master of Cybersecurity & Digital Forensics. Currently building security tools and preparing for a career in security operations.
+Actively developing hands-on skills in Security Operations, SIEM, threat detection, security monitoring, and incident response, with a strong interest in building a career as a SOC Analyst.
 
 ### 🎯 What I'm Working On
 - 🔍 Building network security tools with Python
