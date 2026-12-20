@@ -12,7 +12,7 @@ I'm a Computer Science student at Auckland University of Technology (AUT) studyi
 
 ### 🏆 Certifications & Achievements
 - **ISC2 Certified in Cybersecurity (CC)** - 2024
-- **Cisco CCNA** - Network Security Fundamentals
+- **Cisco CCNA**
 - **Google Cybersecurity Professional Certificate**
 - **CompTIA Security+ SY0-701** 
 
